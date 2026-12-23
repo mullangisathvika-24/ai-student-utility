@@ -43,8 +43,8 @@ student-workspace/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd student-workspace
+git clone https://github.com/mullangisathvika-24/ai-student-utility.git
+cd ai-student-utility
 ```
 
 ### 2. Create a virtual environment (recommended)
