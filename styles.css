@@ -1,0 +1,27 @@
+/* Theme colours are in .streamlit/config.toml */
+[data-testid="stMainBlockContainer"] {
+    max-width: 46rem;
+    padding-top: 4rem;
+}
+
+/* Reading content is set in the serif face */
+[class*="st-key-reading"] p,
+[class*="st-key-reading"] li,
+.answer {
+    font-family: "Source Serif 4", "Source Serif", "Source Serif Pro", Georgia, serif;
+    font-size: 1.08rem;
+    line-height: 1.7;
+}
+
+.answer {
+    border-top: 1px solid #D5DBE3;
+    padding-top: 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
